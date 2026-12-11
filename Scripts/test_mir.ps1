@@ -1,0 +1,1 @@
+Get-ChildItem -Path ${env:ProgramFiles(x86)}\Mir

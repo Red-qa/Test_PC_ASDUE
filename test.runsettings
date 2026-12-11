@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<RunSettings>
+	<!-- Configurations that affect the Test Framework -->
+	
+
+	<!-- Configurations for data collectors -->
+	
+
+	<!-- Parameters used by tests at run time -->
+	<TestRunParameters>
+		<!--Parameter name="nameInstall" value="PC_DCS_OPCv3" /-->
+		<Parameter name="nameInstall" value="PC_DCS_OPCv5" />
+		<!--Parameter name="nameInstall" value="PC_DCS_CLIENT_OPCv3" /-->
+		<!--Parameter name="nameInstall" value="PC_DCS_CLIENT_OPCv5" /-->
+	
+	</TestRunParameters>
+
+	<!-- Configuration for loggers -->
+	
+
+	<!-- Adapter Specific sections -->
+
+	<!-- MSTest adapter -->
+	<MSTest>
+		<MapInconclusiveToFailed>True</MapInconclusiveToFailed>
+		<CaptureTraceOutput>false</CaptureTraceOutput>
+		<DeleteDeploymentDirectoryAfterTestRunIsComplete>False</DeleteDeploymentDirectoryAfterTestRunIsComplete>
+		<DeploymentEnabled>False</DeploymentEnabled>
+		<AssemblyResolution>
+			
+		</AssemblyResolution>
+	</MSTest>
+
+</RunSettings>
